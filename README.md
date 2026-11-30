@@ -1,4 +1,4 @@
-# Laporan Praktikum UNJA — Antigravity Skill
+# Laporan Praktikum UNJA — Gemini Skill
 
 Skill Antigravity siap pakai untuk menyusun **Laporan Praktikum / Makalah Biokimia Tanaman (Universitas Jambi, Jurusan Agroekoteknologi, Fakultas Pertanian)** secara otomatis di **Google Docs**, lengkap dengan verifikasi **jurnal Indonesia 10 tahun terakhir (Crossref DOI)** dan impor referensi otomatis ke **Mendeley Reference Manager**.
 
